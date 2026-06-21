@@ -1,0 +1,434 @@
+[
+  {
+    "package": "@isaacs/fs-minipass",
+    "version": "4.0.1",
+    "path": "node_modules/@isaacs/fs-minipass",
+    "integrity": "sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "balanced-match",
+    "version": "4.0.4",
+    "path": "node_modules/balanced-match",
+    "integrity": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "brace-expansion",
+    "version": "5.0.6",
+    "path": "node_modules/brace-expansion",
+    "integrity": "sha512-kLpxurY4Z4r9sgMsyG0Z9uzsBlgiU/EFKhj/h91/8yHu0edo7XuixOIH3VcJ8kkxs6/jPzoI6U9Vj3WqbMQ94g==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "chownr",
+    "version": "3.0.0",
+    "path": "node_modules/chownr",
+    "integrity": "sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "cliui",
+    "version": "9.0.1",
+    "path": "node_modules/cliui",
+    "integrity": "sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run compile"
+      }
+    ]
+  },
+  {
+    "package": "colorette",
+    "version": "2.0.20",
+    "path": "node_modules/colorette",
+    "integrity": "sha512-IfEDxwoWIjkeXL1eXcDiow4UbKjhLdq6/EuSVR9GMN7KVH3r9gQ83e73hsz1Nd1T3ijd5xv1wcWRYO+D6kCI2w==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "css-select",
+    "version": "6.0.0",
+    "path": "node_modules/css-select",
+    "integrity": "sha512-rZZVSLle8v0+EY8QAkDWrKhpgt6SA5OtHsgBnsj6ZaLb5dmDVOWUDtQitd9ydxxvEjhewNudS6eTVU7uOyzvXw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "cssstyle",
+    "version": "6.2.0",
+    "path": "node_modules/cssstyle",
+    "integrity": "sha512-Fm5NvhYathRnXNVndkUsCCuR63DCLVVwGOOwQw782coXFi5HhkXdu289l59HlXZBawsyNccXfWRYvLzcDCdDig==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "node ./scripts/prepare.mjs"
+      }
+    ]
+  },
+  {
+    "package": "dom-serializer",
+    "version": "2.0.0",
+    "path": "node_modules/dom-serializer",
+    "integrity": "sha512-wIkAryiqt/nV5EQKqQpo3SToSOV9J0DnbJqwK7Wv/Trc92zIAYZ4FlMu+JPFW1DfGFt81ZTCGgDEabffXeLyJg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "domelementtype",
+    "version": "2.3.0",
+    "path": "node_modules/domelementtype",
+    "integrity": "sha512-OLETBj6w0OsagBwdXnPdN0cnMfF9opN69co+7ZrbfPGrdpPVNBUj02spi6B1N7wChLQiPn4CSH/zJvXw56gmHw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "domhandler",
+    "version": "5.0.3",
+    "path": "node_modules/domhandler",
+    "integrity": "sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "domutils",
+    "version": "3.2.2",
+    "path": "node_modules/domutils",
+    "integrity": "sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "entities",
+    "version": "4.5.0",
+    "path": "node_modules/entities",
+    "integrity": "sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "esbuild",
+    "version": "0.27.3",
+    "path": "node_modules/esbuild",
+    "integrity": "sha512-8VwMnyGCONIs6cWue2IdpHxHnAjzxnw2Zr7MkVxB2vjmQ2ivqGFb4LEG3SMnv0Gb2F/G/2yA8zUaiL1gywDCCg==",
+    "hooks": [
+      {
+        "hook": "postinstall",
+        "command": "node install.js"
+      }
+    ]
+  },
+  {
+    "package": "eventsource",
+    "version": "3.0.7",
+    "path": "node_modules/eventsource",
+    "integrity": "sha512-CRT1WTyuQoD771GW56XEZFQ/ZoSfWid1alKGDYMmkt2yl8UXrVR4pspqWNEcqKvVIzg6PAltWjxcSSPrboA4iA==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "express-rate-limit",
+    "version": "8.5.2",
+    "path": "node_modules/express-rate-limit",
+    "integrity": "sha512-5Kb34ipNX694DH48vN9irak1Qx30nb0PLYHXfJgw4YEjiC3ZEmZJhwOp+VfiCYwFzvFTdB9QkArYS5kXa2cx2A==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "run-s compile && husky"
+      }
+    ]
+  },
+  {
+    "package": "get-caller-file",
+    "version": "2.0.5",
+    "path": "node_modules/get-caller-file",
+    "integrity": "sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tsc"
+      }
+    ]
+  },
+  {
+    "package": "glob",
+    "version": "13.0.6",
+    "path": "node_modules/glob",
+    "integrity": "sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy && bash scripts/build.sh"
+      }
+    ]
+  },
+  {
+    "package": "htmlparser2",
+    "version": "10.1.0",
+    "path": "node_modules/htmlparser2",
+    "integrity": "sha512-VTZkM9GWRAtEpveh7MSF6SjjrpNVNNVJfFup7xTY3UpFtm67foy9HDVXneLtFVt4pMz5kZtgNcvCniNFb1hlEQ==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "jsdom",
+    "version": "28.1.0",
+    "path": "node_modules/jsdom",
+    "integrity": "sha512-0+MoQNYyr2rBHqO1xilltfDjV9G7ymYGlAUazgcDLQaUf8JDHbuGwsxN6U9qWaElZ4w1B2r7yEGIL3GdeW3Rug==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm-run-all prepare:*"
+      }
+    ]
+  },
+  {
+    "package": "minimatch",
+    "version": "10.2.5",
+    "path": "node_modules/minimatch",
+    "integrity": "sha512-MULkVLfKGYDFYejP07QOurDLLQpcjk7Fw+7jXS2R2czRQzR56yHRveU5NDJEOviH+hETZKSkIk5c+T23GjFUMg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "minipass",
+    "version": "7.1.3",
+    "path": "node_modules/minipass",
+    "integrity": "sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "minipass-sized",
+    "version": "2.0.0",
+    "path": "node_modules/minipass-sized",
+    "integrity": "sha512-zSsHhto5BcUVM2m1LurnXY6M//cGhVaegT71OfOXoprxT6o780GZd792ea6FfrQkuU4usHZIUczAQMRUE2plzA==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "minizlib",
+    "version": "3.1.0",
+    "path": "node_modules/minizlib",
+    "integrity": "sha512-KZxYo1BUkWD2TVFLr0MQoM8vUUigWD3LlD83a/75BqC+4qE0Hb1Vo5v1FgcfaNXvfXzr+5EhQ6ing/CaBijTlw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "nth-check",
+    "version": "2.1.1",
+    "path": "node_modules/nth-check",
+    "integrity": "sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "path-scurry",
+    "version": "2.0.2",
+    "path": "node_modules/path-scurry",
+    "integrity": "sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy"
+      }
+    ]
+  },
+  {
+    "package": "path-to-regexp",
+    "version": "8.4.2",
+    "path": "node_modules/path-to-regexp",
+    "integrity": "sha512-qRcuIdP69NPm4qbACK+aDogI5CBDMi1jKe0ry5rSQJz8JVLsC7jV8XpiJjGRLLol3N+R5ihGYcrPLTno6pAdBA==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "ts-scripts install && npm run build"
+      }
+    ]
+  },
+  {
+    "package": "rollup",
+    "version": "4.62.2",
+    "path": "node_modules/rollup",
+    "integrity": "sha512-RFnrW4lhXA3s3eqHDZvN654g8OTjzRfqpIRJYczCGB6HzphckVAi/Qh4tbPUbRuDi7s1Llv8g/NspLkttY3gTA==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "husky && npm run prepare:patch && node scripts/check-release.js || npm run build:prepare"
+      }
+    ]
+  },
+  {
+    "package": "signal-exit",
+    "version": "4.1.0",
+    "path": "node_modules/signal-exit",
+    "integrity": "sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tsc -p tsconfig.json && tsc -p tsconfig-esm.json && bash ./scripts/fixup.sh"
+      }
+    ]
+  },
+  {
+    "package": "tar",
+    "version": "7.5.16",
+    "path": "node_modules/tar",
+    "integrity": "sha512-56adEpPMouktRlBLXiaYFFzZ/3+JXa8P9n7WbR+ibIjtviN55mEaOkiysCnPnWm+7kkui1Dn8J9l+g6zV8731w==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "tshy && bash scripts/build.sh"
+      }
+    ]
+  },
+  {
+    "package": "tinyexec",
+    "version": "1.2.4",
+    "path": "node_modules/tinyexec",
+    "integrity": "sha512-SHf/r48b7vOrjve9PxJo3MN5v5yuyjHvdUcrQffT3WXMUfnGmHDVbC4k3sHJaJTgZCwpUplIaAo5ANtMyp3YHg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run build"
+      }
+    ]
+  },
+  {
+    "package": "undici",
+    "version": "7.24.4",
+    "path": "node_modules/undici",
+    "integrity": "sha512-YmfV3YnEDzXRC5lZ2jWtWWHKGUm1zIt8AhesR1tens+HTNv+YZlN/dp6G727LOvMJ8xjP9Be7Y2Sdr96LDm+pg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "husky && node ./scripts/platform-shell.js"
+      }
+    ]
+  },
+  {
+    "package": "whatwg-url",
+    "version": "16.0.1",
+    "path": "node_modules/whatwg-url",
+    "integrity": "sha512-1to4zXBxmXHV3IiSSEInrreIlu02vUOvrhxJJH5vcxYTBDAx51cqZiKdyTxlecdKNSjj8EcxGBxNf6Vg+945gw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "node scripts/transform.js"
+      }
+    ]
+  },
+  {
+    "package": "y18n",
+    "version": "5.0.8",
+    "path": "node_modules/y18n",
+    "integrity": "sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run compile"
+      }
+    ]
+  },
+  {
+    "package": "yargs",
+    "version": "18.0.0",
+    "path": "node_modules/yargs",
+    "integrity": "sha512-4UEqdc2RYGHZc7Doyqkrqiln3p9X2DZVxaGbwhn2pi7MrRagKaOcIKe8L3OxYcbhXLgLFUS3zAYuQjKBQgmuNg==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run compile"
+      }
+    ]
+  },
+  {
+    "package": "yargs-parser",
+    "version": "22.0.0",
+    "path": "node_modules/yargs-parser",
+    "integrity": "sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==",
+    "hooks": [
+      {
+        "hook": "prepare",
+        "command": "npm run compile"
+      }
+    ]
+  }
+]
