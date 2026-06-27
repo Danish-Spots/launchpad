@@ -1,0 +1,21 @@
+.card-container {
+    gap: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-top: 32px;
+    margin-left: 32px;
+    margin-right: 32px;
+    > * {
+        width: 200px;
+        height: 200px;
+        &:hover {
+            cursor: pointer;
+        }
+        .card-text {
+            padding-left: 16px;
+            padding-right: 16px;
+            cursor: pointer;
+        }
+    }
+}

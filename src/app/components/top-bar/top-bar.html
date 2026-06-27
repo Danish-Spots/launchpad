@@ -1,0 +1,32 @@
+
+<ui5-shellbar 
+    class="fd-container"
+    (ui5ProfileClick)="onProfileClicked()">
+    <ui5-button icon="home" slot="startButton" ></ui5-button>
+    <ui5-shellbar-branding slot="branding">
+        {{ currentSite }}
+    </ui5-shellbar-branding>
+
+    <ui5-avatar slot="profile" [initials]="userInitials" id="userMenuOpener">
+    </ui5-avatar>
+</ui5-shellbar>
+<ui5-user-menu id="userMenu" opener="userMenuOpener" [open]="menuOpen()" (ui5Close)="onProfileMenuDismiss()">
+    <ui5-user-menu-account
+        slot="accounts"
+        titleText="Example User"
+        subtitleText="example@user.com"
+        selected>
+    </ui5-user-menu-account>
+    <ui5-user-menu-item icon="action-settings" text="Setting"></ui5-user-menu-item>
+</ui5-user-menu>
+
+<div class="card-container">
+    @for (tile of appTiles; track $index) {
+        <ui5-card>
+            <ui5-card-header [titleText]="tile.name" >
+        
+            </ui5-card-header>
+            <ui5-text class="card-text" [textContent]="tile.description"></ui5-text>
+        </ui5-card>
+    }
+</div>
